@@ -1,0 +1,9 @@
+<component name="libraryTable">
+  <library name="CRSGUI">
+    <CLASSES>
+      <root url="jar://$PROJECT_DIR$/CRSGUI.jar!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES />
+  </library>
+</component>
